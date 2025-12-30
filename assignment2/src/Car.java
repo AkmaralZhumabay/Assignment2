@@ -16,9 +16,8 @@ public class Car extends Vehicle {
         System.out.println("Car engine stopping...");
     }
 
-    //additional method for Car
     public void displayCarInfo() {
-        displayInfo(); // Call parent method
+        displayInfo();
         System.out.println("Doors: " + doors + ", Fuel: " + fuelType);
     }
 }
